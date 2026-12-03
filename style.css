@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+
+:root { --orange: #f08a24; --dark-orange: #c8641a; --blue: #2a6db5; --navy: #1d2b44; --cream: #fff6e8; --sky: #e3f0fb; }
+
+body { color: var(--navy); }
+.bg-cream { background-color: var(--cream); }
+.bg-sky { background-color: var(--sky); }
+.bg-navy { background-color: var(--navy); }
+.text-orange { color: var(--dark-orange); }
+.btn-orange { background-color: var(--orange); border-color: var(--orange); color: #fff; }
+.btn-orange:hover { background-color: var(--dark-orange); border-color: var(--dark-orange); color: #fff; }
+.btn-blue { background-color: var(--blue); border-color: var(--blue); color: #fff; }
+.btn-blue:hover { background-color: var(--navy); border-color: var(--navy); color: #fff; }
+
+/* Comic font and rounded buttons */
+h1, h2, h3, h5, .navbar-brand, .btn, .badge { font-family: 'Bangers', 'Impact', cursive; letter-spacing: 0.05em; font-weight: 400 !important; }
+h1 { text-transform: uppercase; text-shadow: 2px 2px 0 rgba(29, 43, 68, 0.25); }
+.modal-title { font-size: 1.5rem; }
+.navbar-brand { font-size: 1.75rem; }
+.btn { border-radius: 50px; font-size: 1.05rem; }
+
+/* Navbar and cards */
+.navbar { border-bottom: 4px solid var(--orange) !important; }
+.navbar.bg-navy .navbar-brand, .navbar.bg-navy .nav-link { color: #fff !important; }
+.navbar.bg-navy .navbar-toggler { background-color: #fff; }
+a.card { color: var(--navy); text-decoration: none; }
+.card:hover, .picked { box-shadow: 0 0 20px rgba(240, 138, 36, 0.55) !important; }
+.picked { outline: 3px solid var(--orange); }
+
+/* Dragon balls */
+.dball, .dball-lg { display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; border: 2px solid var(--dark-orange); background: radial-gradient(circle at 30% 30%, #ffe3a0, var(--orange)); }
+.dball { width: 34px; height: 34px; margin-right: 8px; color: var(--dark-orange); font-size: 14px; }
+.dball-strip { background: var(--cream); border-bottom: 1px solid #f0d9b5; }
+.dball-lg { flex-wrap: wrap; align-content: center; width: 44px; height: 44px; padding: 6px; margin: 4px 3px; color: #b8321a; font-size: 9px; line-height: 10px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); }
+
+/* Image placeholders with speed lines */
+.tile { min-height: 200px; color: #fff; }
+.tile-sm { min-height: 90px; }
+.tile-orange { background: repeating-conic-gradient(#f7a840 0deg 10deg, #f08a24 10deg 20deg); }
+.tile-blue { background: repeating-conic-gradient(#3f80c4 0deg 10deg, #2a6db5 10deg 20deg); }
+.tile-navy { background: repeating-conic-gradient(#26385a 0deg 10deg, #1d2b44 10deg 20deg); }
+.thumb, .thumb-lg { width: 100%; object-fit: cover; }
+.thumb { height: 90px; }
+.thumb-lg { height: 160px; }
+
+/* Round profile photo */
+.avatar { width: 150px; height: 150px; flex-shrink: 0; overflow: hidden; border-radius: 50%; background: var(--orange); color: #fff; }
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
